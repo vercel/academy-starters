@@ -8,7 +8,7 @@
     "#evals/*": "./evals/*"
   },
   "engines": {
-    "node": "24.x"
+    "node": "26.x"
   },
   "scripts": {
     "build": "next build",
@@ -24,21 +24,21 @@
   "dependencies": {
     "@vercel/connect": "2.9.6",
     "ai": "^7.0.184",
-    "eve": "^0.84.1",
+    "eve": "^1.9.0",
     "zod": "4.6.7",
     "@shadcn/react": "0.3.1",
     "@shikijs/core": "4.6.0",
     "@shikijs/engine-javascript": "4.6.0",
     "@shikijs/engine-oniguruma": "4.6.0",
     "@streamdown/cjk": "1.0.5",
-    "@streamdown/code": "1.1.1",
+    "@streamdown/code": "2.0.1",
     "@streamdown/math": "1.0.4",
     "@streamdown/mermaid": "1.0.4",
     "@tailwindcss/postcss": "4.3.5",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "lucide-react": "1.83.0",
-    "nanoid": "5.1.16",
+    "lucide-react": "1.84.0",
+    "nanoid": "6.0.2",
     "next": "16.4.6",
     "radix-ui": "1.8.1",
     "react": "19.3.1",
@@ -51,7 +51,7 @@
     "use-stick-to-bottom": "1.1.6"
   },
   "devDependencies": {
-    "@types/node": "24.x",
+    "@types/node": "26.x",
     "typescript": "6.0.3",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0"

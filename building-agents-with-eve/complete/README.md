@@ -6,7 +6,7 @@
 
 ### Prerequisites
 
-- Node.js 24 (`engines` asks for `24.x`, and `.nvmrc` pins `24`)
+- Node.js 26 (`engines` asks for `26.x`, matching what `eve init` pins, and `.nvmrc` pins `26`)
 - npm, to match the `package-lock.json` in this folder
 - A Vercel account with AI Gateway access, for the model connection
 

@@ -1,10 +1,6 @@
 import type { NextConfig } from "next";
 import { withEve } from "eve/next";
 
-const nextConfig: NextConfig = {
-  turbopack: {
-    root: process.cwd(),
-  },
-};
+const nextConfig: NextConfig = {};
 
 export default withEve(nextConfig);
