@@ -14,8 +14,8 @@
   },
   "dependencies": {
     "@github-tools/eve-extension": "0.9.0",
-    "@vercel/connect": "2.9.6",
-    "ai": "7.0.184",
+    "@vercel/connect": "2.9.8",
+    "ai": "7.1.1",
     "eve": "0.83.3",
     "zod": "4.6.7"
   },
