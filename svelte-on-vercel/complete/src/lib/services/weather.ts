@@ -62,12 +62,14 @@ export async function fetchWeather(resort: Resort): Promise<WeatherData> {
 
 	const data: OpenMeteoResponse = await response.json();
 	const snowfall24h = data.daily?.snowfall_sum?.[0] ?? 0;
+	// Open-Meteo returns snow depth in feet when precipitation is requested in inches.
+	const snowDepthInches = data.current.snow_depth * 12;
 
 	return {
 		temperature: Math.round(data.current.temperature_2m),
 		snowfall: data.current.snowfall,
 		snowfall24h: Math.round(snowfall24h * 10) / 10,
-		snowDepth: Math.round(data.current.snow_depth * 10) / 10,
+		snowDepth: Math.round(snowDepthInches * 10) / 10,
 		conditions: weatherCodeToConditions(data.current.weather_code, data.current.wind_speed_10m),
 		windSpeed: Math.round(data.current.wind_speed_10m),
 		humidity: data.current.relative_humidity_2m,
