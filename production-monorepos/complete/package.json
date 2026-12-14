@@ -13,8 +13,8 @@
   },
   "devDependencies": {
     "@changesets/cli": "^2.31.1",
-    "prettier": "^3.10.1",
-    "turbo": "^2.11.13"
+    "prettier": "^3.10.2",
+    "turbo": "^2.11.14"
   },
   "packageManager": "pnpm@9.1.0",
   "engines": {

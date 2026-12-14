@@ -15,13 +15,13 @@
   },
   "dependencies": {
     "@github-tools/eve-extension": "0.9.0",
-    "@vercel/connect": "2.9.6",
-    "ai": "7.0.184",
+    "@vercel/connect": "2.10.0",
+    "ai": "7.1.5",
     "eve": "0.83.3",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@types/node": "24.19.4",
+    "@types/node": "24.19.5",
     "typescript": "7.0.2",
     "vitest": "5.1.2"
   },
