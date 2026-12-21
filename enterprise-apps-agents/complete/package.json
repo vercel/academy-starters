@@ -20,20 +20,20 @@
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.2",
-    "ai": "7.0.184",
+    "ai": "7.1.15",
     "eve": "0.84.1",
-    "next": "^16.4.6",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "workflow": "^4.8.18",
+    "workflow": "^4.8.19",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/node": "^24.19.4",
-    "@types/react": "^19.3.3",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
     "tailwindcss": "^4.3.5",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^5.9.3"
   }
 }

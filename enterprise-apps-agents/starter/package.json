@@ -11,15 +11,15 @@
     "start": "next start"
   },
   "dependencies": {
-    "ai": "^7.0.184",
-    "next": "^16.4.6",
+    "ai": "^7.1.15",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/node": "^24.19.4",
-    "@types/react": "^19.3.3",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3"
   }
