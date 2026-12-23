@@ -6,7 +6,7 @@
 
 ### Prerequisites
 
-- Node.js 22 or later
+- Node.js 22.19 or later
 - pnpm 10.34.9, from `packageManager` in `package.json`
 - The [Slack CLI](https://docs.slack.dev/tools/slack-cli/) and a Slack workspace where you can install apps. A [developer sandbox](https://api.slack.com/developer-program) works.
 - A Vercel account with AI Gateway access
@@ -36,7 +36,7 @@ slack run
 
 This is a Slack Agent template built with Bolt for JavaScript (TypeScript), the AI SDK, and the Nitro server framework. It's the starter for the [Slack Agents on Vercel with the AI SDK](https://vercel.com/academy/slack-agents) course on Vercel Academy.
 
-It began as a copy of [vercel-partner-solutions/slack-agent-template](https://github.com/vercel-partner-solutions/slack-agent-template) at commit `2c6a909`, the version the course lessons teach, and has since moved to AI SDK 7 and Bolt 5. It needs Node.js 22 or later.
+It began as a copy of [vercel-partner-solutions/slack-agent-template](https://github.com/vercel-partner-solutions/slack-agent-template) at commit `2c6a909`, the version the course lessons teach, and has since moved to AI SDK 7 and Bolt 5. It needs Node.js 22.19 or later.
 
 Before getting started, make sure you have a development workspace where you have permissions to install apps. You can use a [developer sandbox](https://api.slack.com/developer-program) or [create a workspace](https://slack.com/create)
 
