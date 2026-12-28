@@ -9,9 +9,18 @@
 
 set -e
 
-# Compare the current commit against its parent. If only .md files or anything
-# under docs/ differs, skip the build.
-if git diff --quiet HEAD^ HEAD -- ':!*.md' ':!docs/*'; then
+# Compare against the last successful deployment of this branch, so that a push
+# with several commits can't hide a code change behind a docs-only commit.
+# Vercel leaves the variable empty when the branch has no successful deployment.
+base="$VERCEL_GIT_PREVIOUS_SHA"
+if [ -z "$base" ]; then
+  echo "No previous deployment to compare with. Proceeding with build."
+  exit 1
+fi
+
+# If only .md files or anything under docs/ differs, skip the build. If the
+# commit is missing from Vercel's shallow clone, git fails and the build runs.
+if git diff --quiet "$base" HEAD -- ':!*.md' ':!docs/*'; then
   echo "Only docs changed. Skipping build."
   exit 0
 fi
